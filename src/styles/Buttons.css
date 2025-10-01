@@ -1,0 +1,79 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.btn-section {
+  display: flex;
+  justify-content: space-around;
+  gap: 18px;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+  .btn-section {
+    justify-content: center;
+    gap: 24px;
+    margin: 20px 0;
+  }
+  
+  #mail-btn, #linkedIn-btn {
+    width: 140px;
+    height: 40px;
+    font-size: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  #mail-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  #linkedIn-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+}
+#mail-icon {
+  margin: 0 6px 0 0;
+  width: 12.800000190734863;
+  height: 9.600001335144043;
+  top: 3.2px;
+  left: 1.6px;
+}
+#linkedIn-icon {
+  margin: 0 6px 0 0;
+  width: 12.800000190734863;
+  height: 9.600001335144043;
+  top: 3.2px;
+  left: 1.6px;
+}
+#mail-btn {
+  /* display: flex;
+  justify-content: space-between;
+  align-items: center; */
+  padding-top: 9px, 13px, 9px, 11px;
+  border: 1px solid #d1d5db;
+  width: 115px;
+  height: 34px;
+  background-color: #ffffff;
+  color: #374151;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  border-radius: 4px;
+}
+#linkedIn-btn {
+  border: 0px solid;
+  width: 115px;
+  height: 34px;
+  background-color: #5093e2;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  border-radius: 4px;
+}

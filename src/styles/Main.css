@@ -1,0 +1,45 @@
+.main-section {
+  width: 100%;
+  padding: 20px;
+  background-color: #1A1B21;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+  .main-section {
+    padding: 30px 40px;
+  }
+  
+  .main-section-name {
+    font-size: 30px;
+  }
+  
+  .main-section-designation {
+    font-size: 14px;
+  }
+}
+
+.main-section-name {
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 100%;
+  margin: 0 0 6.18px 0; /* top right bottom left */
+}
+
+.main-section-designation {
+  color: #F3BF99;
+  text-align: center;
+  font-weight: 400;
+  font-size: 12.8px;
+  line-height: 100%;
+  margin: 0 0 8.12 0;
+}
+.main-section-website{
+  color: #F5F5F5;
+  text-align: center;
+  margin: 9px 0 15px 0;
+}

@@ -1,0 +1,60 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.intro-section {
+  margin: 33px auto 0px auto;
+  width: 100%;
+  max-width: 247px;
+  padding: 0 20px;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+  .intro-section {
+    max-width: 450px;
+    margin: 40px auto 20px auto;
+    padding: 0 40px;
+  }
+  
+  #about-me-div-heading, #interest-div-heading {
+    font-size: 28px;
+  }
+  
+  #about-me-div, #interest-div {
+    font-size: 18px;
+    line-height: 160%;
+  }
+}
+#about-me-div {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 10.24px;
+  line-height: 150%;
+  color: #dcdcdc;
+}
+#about-me-div-heading {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 150%;
+  margin:0 0 4px 0;
+}
+#interest-div {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 10.24px;
+  line-height: 150%;
+  color: #dcdcdc;
+}
+#interest-div-heading{
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 150%;
+  margin:4px 0 0 0;
+}
